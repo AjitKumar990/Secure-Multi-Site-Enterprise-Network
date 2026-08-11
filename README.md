@@ -6,7 +6,7 @@ This project is a comprehensive enterprise network designed and simulated using 
 
 The project focuses on building a scalable, secure, and reliable network infrastructure using Cisco networking technologies.
 
-## Diagram
+## Topology Diagram
 <img width="842" height="544" alt="Secure Multi-Site Enterprise Network Image" src="https://github.com/user-attachments/assets/469d98c6-1af3-41ba-aee5-e2bc8b0f60bb" />
 
 ## 🎯 Objectives
